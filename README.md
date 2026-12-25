@@ -4,7 +4,6 @@ Plays an 8 kHz clip from block RAM, filters it live, and sends it to an audio ja
 
 ```
 audio ROM -> low-pass / high-pass / band-pass FIR -> mode switch -> sigma-delta DAC -> audio jack
-                                                                 -> ST7735 waveform display
 ```
 
 ## Design
